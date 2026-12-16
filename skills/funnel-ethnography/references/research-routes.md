@@ -11,7 +11,7 @@ most expensive thing an agent does, and it has been paid for several times alrea
 | Session memory | `mcp__plugin_claude-mem_mcp-search__search` | Three steps: `search` for an index, `timeline` around the hits, `get_observations` on the ids you pick. Not one call. |
 | Transcripts | `mcp__ccd_session_mgmt__search_session_transcripts` | Finds things the memory layer never summarised. |
 | Filesystem | `grep -ril <subject> ~/senlik ~/snlk` | Excludes aside, this is the backstop when the index is stale. |
-| Client folder | `ls ~/senlik/vault/business/clients/` | **Numbered** (`0015-yasar-insurance`). A folder with the bare name may be an empty decoy created by an earlier session. Check both and say which one is live. |
+| Client folder | `ls ~/senlik/vault/business/clients/` | **Numbered** (`0015-acme-insurance`). A folder with the bare name may be an empty decoy created by an earlier session. Check both and say which one is live. |
 | Standing directives | `vault/business/findings.md` | Capped at 30 rows. Read all of it, it is short. |
 | Incident memory | `grep -ril <subject> vault/business/learnings/` | Also grep for the ROUTE you are about to use, not only the subject. |
 
@@ -43,7 +43,7 @@ ls ~/Library/Caches/ms-playwright/ | grep -q chromium_headless_shell || \
   "no pixel" from rung 1.** No pixel means no attribution, which makes every paid node on the
   canvas a prerequisite problem rather than a channel.
 - **Dead conversion surfaces.** grep the rendered HTML for `tel:`, `mailto:`, `#`, and for
-  template placeholders: `123-4567`, `example.com`, `framerbite`, `yourname`, `lorem`. A
+  template placeholders: `123-4567`, `example.com`, `yourname`, `lorem`, the site builder's own demo address. A
   placeholder phone number on a live site is the cheapest fix on any board and the one that
   keeps not getting done. It belongs on the canvas as a red dead-end.
 - **Booking and forms.** Find where each form actually posts. A form with no destination is a

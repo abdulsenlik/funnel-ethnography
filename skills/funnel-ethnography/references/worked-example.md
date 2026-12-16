@@ -136,7 +136,7 @@ What I took from it anyway, because it is the genuinely reusable part:
 What I actually used to produce the file: **a Python generator emitting mxGraph XML
 directly** (`build/gen_funnel.py`, then `build/gen_funnel_tmb.py` for the inverted
 version). This is the route recorded in `learnings/diagram-canvases.md` from the
-Flaming Margaritas job, 2026-11-22. A generator beats hand-written XML because the
+an earlier client job, 2026-11-22. A generator beats hand-written XML because the
 layout maths is in code: for the funnel version I wrote the trapezoid edge equations
 as `left(y)` / `right(y)` in comments and checked every card row against them, which
 is how the cards stay inside the narrowing silhouette.

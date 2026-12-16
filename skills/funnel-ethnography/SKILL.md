@@ -5,7 +5,7 @@ metadata:
   author: Abdul Senlik
   version: 1.0.0
   category: research-and-diagrams
-  born: 2026-12-15 (Yasar Insurance growth-system map)
+  born: 2026-12-15 (an insurance agency growth-system map)
 ---
 
 # funnel-ethnography
@@ -42,7 +42,7 @@ Cheap, local and precise before expensive and remote. Full route with the known 
 `references/research-routes.md`.
 
 1. **`grep -ril <subject> ~/senlik ~/snlk`**, the very first call. **Never trust a folder path
-   given in the brief.** Client folders are numbered (`0015-yasar-insurance`) and the bare-name
+   given in the brief.** Client folders are numbered (`0015-acme-insurance`) and the bare-name
    folder is often an empty decoy left by an earlier session. Trusting the brief's path once
    would have produced "no prior research exists" with 24 files sitting one directory away.
    Let the filesystem say where the folder is.
@@ -185,7 +185,7 @@ the user has not seen rendered, and never iterate twice on an unobserved render.
 
 ## Examples
 
-**"Map Yasar Insurance's whole growth system as a draw.io"** — Phase 1 found 11 states in three
+**"Map an insurance agency's whole growth system as a draw.io"** — Phase 1 found 11 states in three
 agreeing sources and 3 of 6 lines of business confirmed. Phase 2 found the footer `tel:` link
 still a placeholder and zero tracking installed, neither of which was in the vault. The ledger
 turned those into a red dead-end node and a pixel prerequisite node. Most of the funnel scored
