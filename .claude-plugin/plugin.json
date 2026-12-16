@@ -1,0 +1,8 @@
+{
+  "name": "funnel-ethnography",
+  "version": "1.0.0",
+  "description": "Research-first funnel and lifecycle diagrams. Mines prior sessions and the vault, field-verifies the live state, builds a fact ledger where every node is CONFIRMED, INFERRED or GAP, then renders editable .drawio and looks at it before shipping.",
+  "author": { "name": "Abdul Senlik" },
+  "license": "MIT",
+  "skills": ["./skills/funnel-ethnography"]
+}

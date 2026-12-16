@@ -1,0 +1,11 @@
+{
+  "name": "funnel-ethnography",
+  "owner": { "name": "Abdul Senlik" },
+  "plugins": [
+    {
+      "name": "funnel-ethnography",
+      "source": "./",
+      "description": "Research-first funnel, lifecycle and growth-system diagrams that declare what is known, inferred and missing."
+    }
+  ]
+}
